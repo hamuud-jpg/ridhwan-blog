@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog – Muhammad Ridhwan</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>Blog</h1>
+  <p>Thoughts on cybersecurity, game development, and my FYP journey.</p>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label">Latest Posts</p>
+    <h2 class="section-title">Articles &amp; Reflections</h2>
+
+    <div class="cards-grid">
+
+      <!-- Post 1 -->
+      <div class="post-card">
+        <div class="post-header">
+          <span class="post-num">01</span>
+          <span class="post-category">Intrusion Detection</span>
+        </div>
+        <div class="post-body">
+          <h3>What is a Rule-Based Intrusion Detection System?</h3>
+          <p>
+            A rule-based IDS works by comparing observed system or network behaviour 
+            against a set of predefined rules. When an activity matches a rule — for example, 
+            a player dealing damage faster than the game engine allows — an alert is triggered.
+          </p>
+          <p>
+            Unlike machine learning-based IDS, rule-based systems are transparent and 
+            predictable. For my FYP, this approach made sense because we know exactly 
+            what "normal" gameplay looks like, making it straightforward to define thresholds 
+            for suspicious behaviour.
+          </p>
+          <div class="post-meta">
+            <span>📅 June 2025</span>
+            <a href="#" class="read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post 2 -->
+      <div class="post-card">
+        <div class="post-header">
+          <span class="post-num">02</span>
+          <span class="post-category">Game Security</span>
+        </div>
+        <div class="post-body">
+          <h3>Common Cheating Techniques in Online Games and How to Detect Them</h3>
+          <p>
+            Online games face a constant battle against cheaters. Speed hacks manipulate 
+            the game clock to move players faster than intended. God mode exploits modify 
+            health values client-side. Rapid-fire hacks send input events at inhuman rates.
+          </p>
+          <p>
+            For each of these, a well-designed IDS can catch anomalies — for instance, 
+            flagging a player who lands hits at an interval shorter than the minimum attack 
+            cooldown defined in the game logic.
+          </p>
+          <div class="post-meta">
+            <span>📅 May 2025</span>
+            <a href="#" class="read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post 3 -->
+      <div class="post-card">
+        <div class="post-header">
+          <span class="post-num">03</span>
+          <span class="post-category">FYP Journey</span>
+        </div>
+        <div class="post-body">
+          <h3>Converting a Local Unity Game to Online Multiplayer: Lessons Learned</h3>
+          <p>
+            One of the biggest challenges in my FYP was transitioning a local multiplayer 
+            Unity game into a fully online system using Photon PUN 2 and Firebase. 
+            Issues around prefab instantiation and scene flow required careful rethinking 
+            of how game objects are managed across the network.
+          </p>
+          <p>
+            The key lesson: local game logic and networked game logic are fundamentally 
+            different. Authority, synchronisation, and latency all need to be designed 
+            for explicitly — not bolted on later.
+          </p>
+          <div class="post-meta">
+            <span>📅 April 2025</span>
+            <a href="#" class="read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <span>Muhammad Ridhwan Bin Yusof</span> · Built with HTML/CSS/JS · Hosted on GitHub Pages</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

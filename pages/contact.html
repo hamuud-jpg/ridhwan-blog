@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Muhammad Ridhwan</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>Contact</h1>
+  <p>Feel free to reach out — for opportunities, collaboration, or just to connect.</p>
+</div>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <p class="section-label">Let's Connect</p>
+        <h3>Get in Touch</h3>
+        <p>
+          I am open to internship opportunities, cybersecurity discussions, 
+          and collaboration on projects related to network security or game development.
+        </p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2px;">Phone</div>
+            <span>019-8022304</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2px;">Email</div>
+            <a href="mailto:muhdridhwan490@gmail.com" style="color:var(--text); text-decoration:none;">muhdridhwan490@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2px;">Location</div>
+            <span>Besut, Terengganu, Malaysia</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">💼</div>
+          <div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2px;">LinkedIn</div>
+            <a href="https://www.linkedin.com/in/muhdridhwan-08295525a" target="_blank" 
+               style="color:var(--navy); text-decoration:none;">linkedin.com/in/muhdridhwan</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div>
+        <p class="section-label">Send a Message</p>
+        <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin-bottom:1.5rem;">Drop Me a Note</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What is this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <span>Muhammad Ridhwan Bin Yusof</span> · Built with HTML/CSS/JS · Hosted on GitHub Pages</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
